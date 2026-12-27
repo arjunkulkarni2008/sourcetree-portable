@@ -62,3 +62,4 @@ Turn on the full commit graph with author and date columns from day one. Being a
 Sourcetree is a trademark of Atlassian. This portable build is an independent packaging for Windows and is not affiliated with or endorsed by Atlassian. Git and Mercurial are trademarks of their respective owners.
 
 <!-- m:7eead220d6 -->
+
